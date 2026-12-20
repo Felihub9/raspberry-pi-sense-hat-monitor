@@ -324,7 +324,7 @@ corregides; guarda cada mostra a `historic.db` i copia les noves al USB cada nit
 Els textos, les imatges i els scripts d'aquest repositori es distribueixen sota la llicència
 [CC BY-NC-SA 4.0] (https://creativecommons.org/licenses/by-nc-sa/4.0/): pots copiar-los i 
 adaptar-los citant-ne l'autoria, no se'n pot fer ús comercial i les adaptacions s'han de compartir
-amb la mateixa llicència. Vegeu el fitxer `LICENSE`. Només cobreix el contingut original d'aquest
+amb la mateixa llicència. Vegeu el fitxer [`LICENSE`](LICENSE). Només cobreix el contingut original d'aquest
 repositori, no les obres de tercers que s'hi esmenten o s'hi enllacen (Raspberry Pi OS, la biblioteca
 `sense-hat`, Python, SQLite, systemd i els articles de la bibliografia), que tenen les seves pròpies llicències.
 
